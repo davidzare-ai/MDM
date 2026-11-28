@@ -694,6 +694,9 @@ pub fn builtins() -> [&'static Theme; 9] {
     static EMERALD: std::sync::LazyLock<Theme> = std::sync::LazyLock::new(|| {
         crate::themefile::builtin("emerald", include_str!("../assets/themes/emerald.toml"))
     });
+    static APPLE_ICE: std::sync::LazyLock<Theme> = std::sync::LazyLock::new(|| {
+        crate::themefile::builtin("apple-ice", include_str!("../assets/themes/apple-ice.toml"))
+    });
     [
         &CLASSIC,
         &HIGH_CONTRAST,
@@ -704,6 +707,7 @@ pub fn builtins() -> [&'static Theme; 9] {
         &AERO,
         &AQUA,
         &EMERALD,
+        &APPLE_ICE,
     ]
 }
 
@@ -915,6 +919,11 @@ mod tests {
                 "emerald",
                 "Emerald",
                 include_str!("../assets/themes/emerald.toml"),
+            ),
+            (
+                "apple-ice",
+                "Apple Ice Glass",
+                include_str!("../assets/themes/apple-ice.toml"),
             ),
         ] {
             let v: serde_json::Value = toml::from_str(text).unwrap();

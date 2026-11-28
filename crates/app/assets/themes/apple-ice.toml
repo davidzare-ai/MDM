@@ -1,0 +1,89 @@
+name = "Apple Ice Glass"
+inherits = "aqua"
+icon-set = "adwaita"
+icons = "accent"
+
+[controls]
+field-focus = "ring"
+check = "adwaita"
+focus = "ring"
+caption = "adwaita"
+
+[sizes]
+radius = 12
+"radius.part" = 10
+"radius.check" = 99
+"radius.flyout" = 16
+"radius.menu-item" = 10
+"radius.popup" = 16
+"radius.egui" = 12
+
+[seeds.light]
+background = "#f2f6fc"
+surface = "#ffffff"
+header = "#e8effa"
+text = "#0f172a"
+accent = "#007aff"
+selection = "#cce4ff"
+error = "#ff3b30"
+warning = "#ff9500"
+success = "#34c759"
+
+[seeds.dark]
+background = "#0b111e"
+surface = "#131c2e"
+header = "#0f172a"
+text = "#f8fafc"
+accent = "#38bdf8"
+selection = "#1d4ed8"
+error = "#ff453a"
+warning = "#ff9f0a"
+success = "#30d158"
+
+[light]
+window = "#f2f6fce6"
+button = "#ffffffcc"
+"button.hot" = "#e2ecfc"
+"button.pressed" = "#cce0ff"
+"button.border" = "#007aff26"
+"button.bottom" = "#007aff33"
+"button.accent" = "#007aff"
+"button.accent.hot" = "#0062cc"
+"button.accent.pressed" = "#004999"
+"button.accent.text" = "#ffffff"
+selection = "#007aff"
+"selection.text" = "#ffffff"
+"field.border" = "#cbd5e1"
+"field.bottom" = "#007aff"
+"focus.ring" = "#007aff80"
+caption = "#e8effae6"
+"caption.text" = "#0f172a"
+"caption.button" = "#007aff14"
+"caption.hot" = "#007aff29"
+menubar = "#e8effae6"
+"menubar.bottom" = "#007aff1a"
+"menubar.line" = "#007aff1a"
+
+[dark]
+window = "#0b111ee6"
+button = "#1e293bcc"
+"button.hot" = "#283750"
+"button.pressed" = "#334666"
+"button.border" = "#38bdf826"
+"button.bottom" = "#38bdf833"
+"button.accent" = "#0ea5e9"
+"button.accent.hot" = "#38bdf8"
+"button.accent.pressed" = "#0284c7"
+"button.accent.text" = "#ffffff"
+selection = "#0284c7"
+"selection.text" = "#ffffff"
+"field.border" = "#334155"
+"field.bottom" = "#38bdf8"
+"focus.ring" = "#38bdf880"
+caption = "#0f172ae6"
+"caption.text" = "#f8fafc"
+"caption.button" = "#38bdf81a"
+"caption.hot" = "#38bdf833"
+menubar = "#0f172ae6"
+"menubar.bottom" = "#38bdf81a"
+"menubar.line" = "#38bdf81a"

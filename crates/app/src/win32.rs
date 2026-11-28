@@ -1494,6 +1494,14 @@ unsafe fn caption_less(hwnd: HWND, kind: Drawn) {
             &corner as *const _ as *const c_void,
             size_of::<i32>() as u32,
         );
+        // Enable translucent Acrylic glass backdrop on Windows 11 (DWMWA_SYSTEMBACKDROP_TYPE = 38, DWMSBT_TRANSIENTWINDOW = 3)
+        let backdrop: i32 = 3;
+        DwmSetWindowAttribute(
+            hwnd,
+            38,
+            &backdrop as *const _ as *const c_void,
+            size_of::<i32>() as u32,
+        );
         // The frame measured again (WM_NCCALCSIZE), by the system.
         SetWindowPos(
             hwnd,
